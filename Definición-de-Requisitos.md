@@ -1,5 +1,7 @@
 Este documento será el medidor principal de viabilidad que se propone en el modelo propuesto. Para finalizar la actividad de Aprobación se realizará al finalizar el sprint y contará con la aprobación del usuario.
 
+Este sistema debe permitir todo lo que permite el sistema de la universidad, adicionalmente debe tener alertas para los docentes y la dirección/decanatura de los programas cuando el promedio de un docente sea inferior al esperado.
+
 
 Figura 1. Modelo propuesto - Etapa Desarrollo de requisitos detalle.
  
